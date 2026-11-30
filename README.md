@@ -80,7 +80,7 @@ I'm a B.Tech graduate passionate about backend development and building real-wor
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sk-shanvaz-437957276)
 
-📧 Email: YOUR_EMAIL_ADDRESS
+📧 Email
 
 shaikshanvaz278@gmail.com
 
