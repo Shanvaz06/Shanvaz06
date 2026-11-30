@@ -51,10 +51,13 @@ I'm a B.Tech graduate passionate about backend development and building real-wor
 - Implemented authentication using JWT.
 - Integrated frontend with backend APIs for product and cart management.
 
+🔗 [View Project](https://github.com/Shanvaz06/sales-savvy-frontend)
+
 ### 3. Retail Sales and Customer Analytics
 - SQL-based project focused on retail sales and customer data analysis.
 - Practiced SQL queries for extracting meaningful business insights.
 
+🔗 [View Project](https://github.com/Shanvaz06/Retail-Sales-Customer-Analytics)
 ---
 
 ## 📊 GitHub Statistics
