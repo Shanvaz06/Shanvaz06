@@ -1,129 +1,139 @@
-<!-- ================= PROFILE HEADER ================= -->
+<!-- ================= HERO SECTION ================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10002B,50:3C096C,100:7B2CBF&height=190&section=header&text=SHAIK%20SHANVAZ&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=JAVA%20BACKEND%20DEVELOPER&descSize=17&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:052E16,50:166534,100:22C55E&height=220&section=header&text=SHAIK%20SHANVAZ&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=JAVA%20BACKEND%20DEVELOPER&descSize=18&descAlignY=68" width="100%" />
 
-# 👨‍💻 Java Backend Developer
+# Hello, I'm Shanvaz 👋
 
-**Building practical applications with Java, Spring Boot and MySQL.**
+### Java Backend Developer | Spring Boot | MySQL
 
-<a href="https://github.com/Shanvaz06">
-  <img src="https://img.shields.io/badge/GitHub-Profile-7B2CBF?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/sk-shanvaz-437957276">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+**Building backend applications and turning ideas into practical software solutions.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-166534?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shanvaz06)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-166534?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sk-shanvaz-437957276)
 
 </div>
 
 ---
 
-## `01` — About Me
+## 01 — About Me
 
-I'm a 2026 B.Tech graduate focused on backend development and building practical software applications.
+I'm a 2026 B.Tech graduate passionate about backend development and building useful software applications.
 
-- 💻 Interested in Java Backend Development.
-- 🌱 Currently strengthening my Spring Boot and Generative AI skills.
-- ⚙️ Interested in REST APIs, database management and application development.
-- 🎯 Looking for entry-level software development opportunities.
+- 🎓 B.Tech Graduate — 2026
+- 💻 Focused on Java Backend Development
+- 🌱 Learning Spring Boot and Generative AI
+- ⚙️ Interested in REST APIs, backend systems and database management
+- 🎯 Looking for entry-level software development opportunities
 
 ---
 
-## `02` — Technology Stack
+## 02 — Technical Expertise
 
 <div align="center">
 
-### Programming & Backend
+### Backend Development
 
 <img src="https://skillicons.dev/icons?i=java,spring,mysql&theme=dark" />
 
-### Frontend & Tools
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,eclipse&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,eclipse&theme=dark" />
 
 </div>
 
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
 | Programming | Java, SQL |
 | Backend | Spring Boot, Spring Data JPA, Hibernate |
 | Database | MySQL |
 | Frontend | HTML, CSS, JavaScript, React |
 | Tools | Eclipse, Git, GitHub |
+| Concepts | OOP, REST APIs, CRUD, JWT Authentication |
 
 ---
 
-## `03` — Featured Projects
+## 03 — Featured Projects
 
-### ◈ Employee Management System
+### 01. Employee Management System
 
 **Java · Spring Boot · Spring Data JPA · MySQL**
 
 - Developed a backend application for employee management.
-- Used Controller, Service, Repository and Entity layers.
-- Implemented CRUD operations using Spring Data JPA.
+- Implemented CRUD operations using REST APIs.
+- Organized code using Controller, Service, Repository and Entity layers.
 
-[↗ Explore Repository](https://github.com/Shanvaz06/Employee-Management-System)
-
-### ◈ Sales Savvy — E-commerce Application
-
-**React · Java · Spring Boot · MySQL · JWT**
-
-- Worked on backend APIs for an e-commerce application.
-- Integrated frontend features with backend APIs.
-- Worked with authentication, product and cart functionality.
-
-[↗ Explore Frontend Repository](https://github.com/Shanvaz06/sales-savvy-frontend)
-
-### ◈ OTP Authentication System
-
-**Java · Spring Boot · MySQL**
-
-- Built an authentication project with registration and login functionality.
-- Implemented OTP verification functionality.
-- Used Spring Boot and MySQL for backend development.
-
-[↗ Explore Repository](https://github.com/Shanvaz06/OTP-Authentication-System)
-
-### ◈ Retail Sales & Customer Analytics
-
-**SQL · MySQL**
-
-- Worked with retail sales and customer datasets.
-- Practiced SQL joins, aggregate functions and analytical queries.
-
-[↗ Explore Repository](https://github.com/Shanvaz06/Retail-Sales-Customer-Analytics)
+[View Source Code →](https://github.com/Shanvaz06/Employee-Management-System)
 
 ---
 
-## `04` — GitHub Analytics
+### 02. Sales Savvy — E-commerce Application
+
+**React · Java · Spring Boot · MySQL · JWT**
+
+- Worked on backend API development and frontend integration.
+- Implemented JWT-based authentication.
+- Worked with product listing and cart functionality.
+
+[View Frontend Repository →](https://github.com/Shanvaz06/sales-savvy-frontend)
+
+---
+
+### 03. OTP Authentication System
+
+**Java · Spring Boot · MySQL**
+
+- Developed registration and login functionality.
+- Implemented OTP verification functionality.
+- Used Spring Boot and MySQL for backend development.
+
+[View Source Code →](https://github.com/Shanvaz06/OTP-Authentication-System)
+
+---
+
+### 04. Retail Sales & Customer Analytics
+
+**SQL · MySQL**
+
+- Explored retail sales and customer data using SQL.
+- Practiced joins and aggregate functions.
+- Worked on analytical queries.
+
+[View Source Code →](https://github.com/Shanvaz06/Retail-Sales-Customer-Analytics)
+
+---
+
+## 04 — GitHub Overview
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Shanvaz06&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" width="95%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Shanvaz06&show_icons=true&theme=merko&hide_border=true" width="95%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shanvaz06&layout=compact&theme=midnight-purple&hide_border=true" width="95%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shanvaz06&layout=compact&theme=merko&hide_border=true" width="95%" />
 
-<img src="https://streak-stats.demolab.com?user=Shanvaz06&theme=midnight-purple&hide_border=true" width="95%" />
+<img src="https://streak-stats.demolab.com?user=Shanvaz06&theme=merko&hide_border=true" width="95%" />
 
 </div>
 
 ---
 
-## `05` — Let's Connect
+## 05 — Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/Shanvaz06">
-  <img src="https://img.shields.io/badge/GitHub-Shanvaz06-7B2CBF?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/sk-shanvaz-437957276">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+I'm open to connecting with developers, collaborating on projects and exploring entry-level software development opportunities.
 
-### 💜 Learn • Build • Improve
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-166534?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sk-shanvaz-437957276)
 
-*Always learning. Always building.*
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Work-166534?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shanvaz06)
+
+### Thanks for visiting my profile! 💚
+
+*Keep Learning. Keep Building. Keep Growing.*
 
 </div>
