@@ -1,126 +1,127 @@
-\<!-- ===================================================== -->
+&#x20;\<!-- PROFILE HEADER -->
 
-\<!-- PREMIUM GITHUB PROFILE | NAVY + ELECTRIC BLUE -->
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&height=190&color=0:080D1A,45:102448,100:1769FF&text=SHANVAZ%20SHAIK&fontSize=44&fontColor=FFFFFF&fontAlignY=42&desc=JAVA%20BACKEND%20DEVELOPER&descSize=16&descColor=9CC4FF&descAlignY=68](https://capsule-render.vercel.app/api?type=rect\&height=190\&color=0:080D1A,45:102448,100:1769FF\&text=SHANVAZ%20SHAIK\&fontSize=44\&fontColor=FFFFFF\&fontAlignY=42\&desc=JAVA%20BACKEND%20DEVELOPER\&descSize=16\&descColor=9CC4FF\&descAlignY=68)" width="100%" /> \</p>
 
-\<!-- ===================================================== -->
+\<h2 align="center">Engineering practical solutions through code.\</h2>
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:101F3D,100:1769FF&height=220&section=header&text=SHANVAZ%20SHAIK&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=JAVA%20BACKEND%20DEVELOPER&descSize=17&descAlignY=65&descColor=8DB8FF](https://capsule-render.vercel.app/api?type=rect\&color=0:080D1A,50:101F3D,100:1769FF\&height=220\&section=header\&text=SHANVAZ%20SHAIK\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=42\&desc=JAVA%20BACKEND%20DEVELOPER\&descSize=17\&descAlignY=65\&descColor=8DB8FF)" width="100%" />
+&#x20; Java · Spring Boot · REST APIs · SQL
 \</p>
 
-\<h3 align="center">Building reliable backend applications with Java and Spring Boot.\</h3>
-
-\<p align="center">   \<a href="[https://github.com/Shanvaz06](https://github.com/Shanvaz06)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-101F3D?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GitHub-Profile-101F3D?style=for-the-badge\&logo=github\&logoColor=FFFFFF)" />   \</a>   \<a href="https://www.linkedin.com/in/sk-shanvaz-437957276">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=FFFFFF)" />   \</a>   \<a href="mailto\:shaikshanvaz278@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-1769FF?style=for-the-badge&logo=gmail&logoColor=FFFFFF](https://img.shields.io/badge/Email-Contact-1769FF?style=for-the-badge\&logo=gmail\&logoColor=FFFFFF)" />   \</a> \</p>
-
----
-
-## `01` — ABOUT ME
-
-I'm a 2026 B.Tech graduate focused on **Java Backend Development** and building practical software applications.
-
-I work with Java, Spring Boot, Spring Data JPA and MySQL, with hands-on project experience in backend application development, REST APIs, database integration and authentication.
-
-My current focus is strengthening my backend engineering fundamentals, improving problem-solving skills and building well-structured applications.
-
-- Focus: Java Backend Development
-- Backend: Spring Boot, Spring Data JPA, Hibernate
-- Database: MySQL and SQL
-- Interests: REST APIs, backend architecture and application development
-- Career goal: Entry-level Java Developer / Backend Developer opportunities
+\<p align="center">
+&#x20; \<a href="[https://github.com/Shanvaz06](https://github.com/Shanvaz06)">GitHub\</a>
+&#x20; \&nbsp; | \&nbsp;
+&#x20; \<a href="https://www.linkedin.com/in/sk-shanvaz-437957276">LinkedIn\</a>
+&#x20; \&nbsp; | \&nbsp;
+&#x20; \<a href="mailto\:shaikshanvaz278@gmail.com">Email\</a>
+\</p>
 
 ---
 
-## `02` — TECHNICAL STACK
+## ABOUT
 
-**PROGRAMMING**
+I'm a 2026 B.Tech graduate focused on Java backend development and building practical software applications.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,mysql,js](https://skillicons.dev/icons?i=java,mysql,js)" /> \</p>
+I have hands-on project experience with Java, Spring Boot, Spring Data JPA and MySQL, including REST API development, CRUD operations, database integration and authentication.
 
-**BACKEND DEVELOPMENT**
+I enjoy understanding how applications work behind the scenes — from business logic and API design to database interactions.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=spring,hibernate](https://skillicons.dev/icons?i=spring,hibernate)" /> \</p>
-
-**FRONTEND TECHNOLOGIES**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
-
-**DEVELOPMENT TOOLS**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,eclipse,vscode](https://skillicons.dev/icons?i=git,github,eclipse,vscode)" /> \</p>
-
-**CORE CONCEPTS**
-
-- Object-Oriented Programming
-- RESTful API Development
-- CRUD Operations
-- Spring Data JPA
-- Database Integration
-- JWT Authentication
+**Currently focused on:** Strengthening Java fundamentals, backend development and problem-solving.
 
 ---
 
-## `03` — FEATURED PROJECTS
+## TECHNOLOGY
 
-### 01. Employee Management System
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,mysql,hibernate](https://skillicons.dev/icons?i=java,spring,mysql,hibernate)" />
+\</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
+\</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,eclipse,vscode](https://skillicons.dev/icons?i=git,github,eclipse,vscode)" />
+\</p>
 
-A Java Spring Boot backend application for managing employee information through a layered application structure.
-
-**Tech:** Java · Spring Boot · Spring Data JPA · MySQL
-
-[VIEW SOURCE CODE →](https://github.com/Shanvaz06/Employee-Management-System)
-
-### 02. OTP Authentication System
-
-A backend authentication project focused on user registration, login and OTP verification.
-
-**Tech:** Java · Spring Boot · MySQL
-
-[VIEW SOURCE CODE →](https://github.com/Shanvaz06/OTP-Authentication-System)
-
-### 03. Sales Savvy — E-commerce Application
-
-An e-commerce frontend with product listings, shopping cart and user/admin interfaces, integrated with backend APIs.
-
-**Tech:** React · JavaScript · HTML · CSS
-
-[VIEW FRONTEND →](https://github.com/Shanvaz06/sales-savvy-frontend)
-
-### 04. Retail Sales & Customer Analytics
-
-A SQL-based project exploring retail sales data, customer purchasing behaviour and business insights.
-
-**Tech:** MySQL · SQL
-
-[VIEW SOURCE CODE →](https://github.com/Shanvaz06/Retail-Sales-Customer-Analytics)
-
-### 05. Food Website
-
-A frontend web project demonstrating website layout, structure and styling.
-
-**Tech:** HTML5 · CSS3
-
-[VIEW SOURCE CODE →](https://github.com/Shanvaz06/Food-website)
+| Area        | Technologies                            |
+| :---------- | :-------------------------------------- |
+| Programming | Java, SQL                               |
+| Backend     | Spring Boot, Spring Data JPA, Hibernate |
+| Database    | MySQL                                   |
+| Frontend    | HTML, CSS, JavaScript, React            |
+| Tools       | Git, GitHub, Eclipse                    |
 
 ---
 
-## `04` — GITHUB ANALYTICS
+## SELECTED WORK
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Shanvaz06&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=4D91FF&icon_color=4D91FF&text_color=C9D7F2](https://github-readme-stats.vercel.app/api?username=Shanvaz06\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080D1A\&title_color=4D91FF\&icon_color=4D91FF\&text_color=C9D7F2)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shanvaz06&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=4D91FF&text_color=C9D7F2](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanvaz06\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080D1A\&title_color=4D91FF\&text_color=C9D7F2)" /> \</p>
+A selection of projects demonstrating my development experience and technical interests.
 
-## CONTRIBUTION STREAK
+### 01 / EMPLOYEE MANAGEMENT SYSTEM
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Shanvaz06&theme=tokyonight&hide_border=true&background=080D1A&ring=4D91FF&fire=4D91FF&currStreakLabel=4D91FF](https://streak-stats.demolab.com?user=Shanvaz06\&theme=tokyonight\&hide_border=true\&background=080D1A\&ring=4D91FF\&fire=4D91FF\&currStreakLabel=4D91FF)" /> \</p>
+**Java · Spring Boot · Spring Data JPA · MySQL**
 
-## CONTRIBUTION ACTIVITY
+Backend application for managing employee information, organized using controller, service, repository and entity layers.
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Shanvaz06&bg_color=080D1A&color=C9D7F2&line=4D91FF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Shanvaz06\&bg_color=080D1A\&color=C9D7F2\&line=4D91FF\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" /> \</p>
+[Explore repository ↗](https://github.com/Shanvaz06/Employee-Management-System)
+
+### 02 / OTP AUTHENTICATION SYSTEM
+
+**Java · Spring Boot · MySQL**
+
+Authentication-focused application covering user registration, login and OTP verification.
+
+[Explore repository ↗](https://github.com/Shanvaz06/OTP-Authentication-System)
+
+### 03 / SALES SAVVY — E-COMMERCE
+
+**React · JavaScript · HTML · CSS**
+
+E-commerce frontend with product browsing, shopping cart and user/admin interfaces, integrated with backend APIs.
+
+[Explore frontend ↗](https://github.com/Shanvaz06/sales-savvy-frontend)
+
+### 04 / RETAIL SALES & CUSTOMER ANALYTICS
+
+**MySQL · SQL**
+
+SQL project exploring retail sales data and customer analytics through queries and data analysis.
+
+[Explore repository ↗](https://github.com/Shanvaz06/Retail-Sales-Customer-Analytics)
+
+### 05 / FOOD WEBSITE
+
+**HTML5 · CSS3**
+
+Frontend project demonstrating web page structure, layout and styling.
+
+[Explore repository ↗](https://github.com/Shanvaz06/Food-website)
 
 ---
 
-## `05` — LET'S CONNECT
+## GITHUB OVERVIEW
 
-\<p align="center">   \<a href="https://www.linkedin.com/in/sk-shanvaz-437957276">     \<img src="[https://img.shields.io/badge/LinkedIn-Professional_Network-1769FF?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Professional_Network-1769FF?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:shaikshanvaz278@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Get_In_Touch-101F3D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Get_In_Touch-101F3D?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Shanvaz06&show_icons=true&hide_border=true&bg_color=080D1A&title_color=58A6FF&icon_color=58A6FF&text_color=C9D7F2&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Shanvaz06\&show_icons=true\&hide_border=true\&bg_color=080D1A\&title_color=58A6FF\&icon_color=58A6FF\&text_color=C9D7F2\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shanvaz06&layout=compact&hide_border=true&bg_color=080D1A&title_color=58A6FF&text_color=C9D7F2](https://github-readme-stats.vercel.app/api/top-langs/?username=Shanvaz06\&layout=compact\&hide_border=true\&bg_color=080D1A\&title_color=58A6FF\&text_color=C9D7F2)" />
+\</p>
 
-\<p align="center">   \<i>Learn continuously. Build thoughtfully. Engineer solutions.\</i> \</p>
+---
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1769FF,100:080D1A&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:1769FF,100:080D1A\&height=110\&section=footer)" width="100%" /> \</p>
+## CONNECT
+
+\<p align="center">
+&#x20; \<a href="https://www.linkedin.com/in/sk-shanvaz-437957276">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-1769FF?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-1769FF?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:shaikshanvaz278@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-172B4D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-172B4D?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Continuous learning. Thoughtful engineering. Practical solutions.\</sub>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&height=90&color=0:1769FF,100:080D1A&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=90\&color=0:1769FF,100:080D1A\&section=footer)" width="100%" />
+\</p>
